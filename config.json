@@ -1,0 +1,22 @@
+{
+  "bot_name": "𝗚𝗠 𝗚𝗔𝗜𝗬𝗔",
+  "owner_number": "94764802314",
+  "prefix": ".",
+  "work_type": "public",
+  "auto_react": true,
+  "react_emojis": [
+    "❤️",
+    "👑"
+  ],
+  "react_index": 0,
+  "always_online": false,
+  "bot_logo": "",
+  "auto_join_group": "https://chat.whatsapp.com/Dmxp9uNBKPY7NGxC6w3cjW",
+  "owner_react": true,
+  "owner_react_emojis": [
+    "🙍‍♀️"
+  ],
+  "owner_react_index": 0,
+  "auto_joined_accounts": [],
+  "vv_mode": "private"
+}

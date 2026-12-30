@@ -1,0 +1,22 @@
+{
+  "name": "gm-gaiya-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "GM GAIYA WhatsApp Bot (Node.js / Baileys) with Web Pair Code UI for 24/7 hosting on hosting.jchege.tech",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "author": "GM GAIYA (+94764802314)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.5.0"
+  }
+}
